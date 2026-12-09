@@ -1,0 +1,14 @@
+# Análisis de datos
+numpy
+pandas
+
+# Visualización
+matplotlib
+seaborn
+
+# Modelado / predicción supervisada
+scikit-learn
+
+# Notebooks
+ipykernel
+jupyter
